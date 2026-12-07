@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, datasets, or preprint, please cite it as below."
+title: "Multi-Modal Translational Atlas of Transthyretin (TTR) Amyloidosis in the Post–CARDIO-TTRansform Era"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+date-released: "2026-12-06"
+version: "1.0.0"
+doi: "10.5281/zenodo.24914625"
+repository-code: "https://github.com/jmbailey-bio/TTR"
+license: "MIT"
+keywords:
+  - transthyretin amyloidosis
+  - ATTR-CM
+  - CARDIO-TTRansform
+  - OpenFDA FAERS
+  - BCRP statin DDI
+  - Shrake-Rupley SASA
+  - CNS-penetrant TTR stabilizers
+  - Wager CNS MPO v1
