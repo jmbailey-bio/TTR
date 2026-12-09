@@ -1,5 +1,7 @@
 # Multi-Modal Translational Atlas of Transthyretin (TTR) Amyloidosis in the Post–CARDIO-TTRansform Era
 
+Not yet passed internal AI review.
+
 **Author:** Jacob M. Bailey, Independent Researcher (`jacob.michael.bailey@gmail.com`)  
 **ORCID:** [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)  
 **Preprint DOI:** [10.5281/zenodo.24914625](https://doi.org/10.5281/zenodo.24914625)  
